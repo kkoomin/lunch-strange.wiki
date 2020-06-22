@@ -20,6 +20,7 @@
 2. 로그인 된 유저에 한하여 음식점 리뷰 작성 기능
 
 ## 기술 스택
-- Front-end : Vue.js
-- Back-end : Node.js, MongoDB
-
+- Front-end: Vue.js
+- Back-end: Node.js,
+- Database: MongoDB
+- Library: Vue-multiselect
